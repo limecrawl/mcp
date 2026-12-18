@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.limecrawl/limecrawl",
+  "title": "Limecrawl",
+  "description": "Public data from TikTok, Instagram, YouTube, Reddit, X, the Meta Ad Library and more, as JSON.",
+  "repository": {
+    "url": "https://github.com/limecrawl/mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://limecrawl.com/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.limecrawl.com/mcp"
+    }
+  ]
+}
